@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كشف تسربات المياه بالرياض</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#f5f5f5}
+header{background:#0077b6;color:#fff;padding:20px;text-align:center}
+.container{padding:15px;max-width:600px;margin:auto}
+.btn{display:block;padding:15px;margin:10px 0;text-align:center;color:#fff;text-decoration:none;border-radius:8px;font-size:18px}
+.call{background:#28a745}
+.whatsapp{background:#25d366}
+.box{background:#fff;padding:15px;margin-top:10px;border-radius:10px}
+.sticky{position:fixed;bottom:0;width:100%;display:flex}
+.sticky a{flex:1;padding:12px;text-align:center;color:#fff;text-decoration:none}
+.call2{background:#28a745}
+.whatsapp2{background:#25d366}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>كشف تسربات المياه بالرياض</h1>
+<p>خدمة سريعة 24 ساعة بدون تكسير</p>
+</header>
+
+<div class="container">
+
+<a href="tel:05XXXXXXXX" class="btn call">📞 اتصال الآن</a>
+<a href="https://wa.me/9665XXXXXXXX" class="btn whatsapp">💬 واتساب</a>
+
+<div class="box">
+<h3>خدماتنا</h3>
+<p>كشف تسربات - إصلاح - عزل خزانات - فحص شامل</p>
+</div>
+
+<div class="box">
+<h3>لماذا نحن؟</h3>
+<p>سريع - أسعار مناسبة - ضمان - أجهزة حديثة</p>
+</div>
+
+<div class="box">
+<h3>اتصل بنا</h3>
+<p>📞 05XXXXXXXX</p>
+<p>📍 الرياض</p>
+</div>
+
+</div>
+
+<div class="sticky">
+<a href="tel:05XXXXXXXX" class="call2">📞 اتصال</a>
+<a href="https://wa.me/9665XXXXXXXX" class="whatsapp2">💬 واتساب</a>
+</div>
+
+</body>
+</html>
